@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AnimeVerse - HTML5 Forms & Media</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            color: black;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        div {
+            margin-bottom: 20px;
+        }
+
+        fieldset {
+            width: 500px;
+            padding: 15px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div>
+
+        <h1>AnimeVerse</h1>
+
+        <p>
+            Welcome to AnimeVerse! Register below to become a member and enjoy anime content.
+        </p>
+<hr>
+
+<!-- Anime Registration Form -->
+
+<div>
+
+    <h2>Join AnimeVerse</h2>
+
+    <form>
+
+        <fieldset>
+
+            <legend>Registration Form</legend>
+
+            <label>Full Name:</label><br>
+            <input type="text" placeholder="Enter your name"><br><br>
+
+            <label>Email:</label><br>
+            <input type="email" placeholder="Enter your email"><br><br>
+
+            <label>Password:</label><br>
+            <input type="password" placeholder="Enter password"><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date"><br><br>
+
+            <label>Gender:</label><br>
+
+            <input type="radio" name="gender"> Male
+
+            <input type="radio" name="gender"> Female
+
+            <input type="radio" name="gender"> Other
+
+            <br><br>
+
+            <label>Favorite Genre:</label><br>
+
+            <input type="checkbox"> Action
+
+            <input type="checkbox"> Adventure
+
+            <input type="checkbox"> Fantasy
+
+            <br><br>
+
+            <label>Favorite Anime:</label><br>
+
+            <select>
+
+                <option>Naruto</option>
+
+                <option>One Piece</option>
+
+                <option>Demon Slayer</option>
+
+                <option>Attack on Titan</option>
+
+            </select>
+
+            <br><br>
+
+            <label>Why do you like Anime?</label><br>
+
+            <textarea rows="4" cols="40"></textarea>
+
+            <br><br>
+
+            <label>Upload Profile Picture:</label><br>
+
+            <input type="file">
+
+            <br><br>
+
+            <input type="submit" value="Register">
+
+            <input type="reset" value="Clear">
+
+        </fieldset>
+
+    </form>
+
+</div>
+<hr>
+
+<!-- Audio Section -->
+<div>
+
+    <h2>Anime Opening Song</h2>
+
+    <audio controls>
+        <source src="audio/anime-song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+    </audio>
+
+</div>
+
+<hr>
+
+<!-- Video Section -->
+<div>
+
+    <h2>Anime Trailer</h2>
+
+    <video width="500" controls>
+        <source src="video/anime-trailer.mp4" type="video/mp4">
+        Your browser does not support video.
+    </video>
+
+</div>
+
+<hr>
+
+<!-- Embed Section -->
+<div>
+
+    <h2>Anime Guide (PDF)</h2>
+
+    <embed src="docs/anime-guide.pdf"
+           width="500"
+           height="350">
+
+</div>
+
+<hr>
+
+<!-- Iframe Section -->
+<div>
+
+    <h2>Watch Anime Trailer</h2>
+
+    <iframe
+        width="560"
+        height="315"
+        src="https://www.youtube.com/embed/QczGoCmX-pI"
+        title="YouTube video player"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+<hr>
+
+<!-- Progress Section -->
+<div>
+
+    <h2>Website Completion</h2>
+
+    <p>AnimeVerse Website Progress</p>
+
+    <progress value="80" max="100"></progress>
+
+</div>
+
+<hr>
+
+<!-- Footer -->
+<div align="center">
+
+    <p><b>© 2026 AnimeVerse | Web Technology Lab</b></p>
+
+</div>
+    </div>
+
+</body>
+
+</html>
